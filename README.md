@@ -1,10 +1,10 @@
 # maxindino.com
 
-Your very own website! Everything in this folder is the site.
+Your very own website! Everything in the `docs` folder is the website. Whatever you put there shows up on the internet.
 
 ## Look at it on your computer
 
-Double-click `index.html` to open it in your browser. After you change a file, save it and refresh the browser.
+Double-click `docs/index.html` to open it in your browser. After you change a file, save it and refresh the browser.
 
 ## Put your changes on the internet
 
@@ -21,7 +21,7 @@ Wait a minute, then go to https://maxindino.com.
 - `git status`: shows what you changed
 - `git diff`: shows exactly which lines changed
 - `git log`: shows every save you've made so far
-- `git restore index.html`: undoes changes you haven't committed yet
+- `git restore docs/index.html`: undoes changes you haven't committed yet
 
 ## Rules for the public internet
 
