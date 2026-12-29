@@ -3,8 +3,10 @@ body {
   max-width: 700px;
   margin: 40px auto;
   padding: 0 16px;
+  background-color: #644c43;
 }
 
 h1 {
-  color: darkgreen;
+  color: #ffff;
+  text-align: center;
 }
