@@ -4,9 +4,13 @@ body {
   margin: 40px auto;
   padding: 0 16px;
   background-color: #644c43;
+  font-size: 1.10rem;
 }
 
 h1 {
   color: #ffff;
+  text-align: center;
+}
+h2 {
   text-align: center;
 }
