@@ -23,6 +23,15 @@ Wait a minute, then go to https://maxindino.com.
 - `git log`: shows every save you've made so far
 - `git restore docs/index.html`: undoes changes you haven't committed yet
 
+## Deploy the site
+
+Deploy the site with the deploy script. Put what you changed in quotes and enter
+your ssh key password:
+
+```sh
+./deploy.sh "I changed something!!"
+```
+
 ## Rules for the public internet
 
 - Don't put your school, your town, personal information, or photos of your face on the site.
